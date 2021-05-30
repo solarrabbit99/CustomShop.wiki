@@ -33,5 +33,5 @@ used for both selling and buying at the same time.
 
 1.  Sneak + punch the briefcase that you own with **item in main hand**.
 2.  Type the price that you want to sell/buy it for in chat.
-3.  Sneak + punch the vending machine again with the **empty main hand**.
+3.  Sneak + punch the briefcase again with the **empty main hand**.
 4.  Interact with the GUI configure shop settings.
