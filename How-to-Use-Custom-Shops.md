@@ -2,9 +2,9 @@
 
 |**Type of Shop**|**Content**|
 |-|-|
-|[Vending Machines](https://github.com/zhenghanlee/CustomShop/wiki/How-to-Use-Custom-Shops/)|Steps to buy items|
+|[Vending Machines](https://github.com/zhenghanlee/CustomShop/wiki/How-to-Use-Custom-Shops#vending-machines)|Steps to buy items|
 ||Steps to list items|
-|Newt's Briefcase|Steps to buy/sell items|
+|[Newt's Briefcase]((https://github.com/zhenghanlee/CustomShop/wiki/How-to-Use-Custom-Shops#newt's-briefcase))|Steps to buy/sell items|
 ||Steps to list items|
 ||Steps to remove shops|
 
