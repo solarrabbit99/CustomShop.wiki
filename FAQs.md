@@ -16,4 +16,4 @@ It is likely due to user having the textures loaded locally while the server upd
 Yes, you can reduce a player's total shop count manually by running `/customshop setcount <player> <count>`. Be reminded to correct back the shop count when it decreases on the admin shop's removal.
 
 ### 6. How was I able to break custom shop after getting stripped of the `customshop.admin` permission **OR** unable to break custom shops after obtaining `customshop.admin` permission?
-Permission might take some time to reload. Wait for a few seconds before retrying.
+Permissions may take some time to reload. Wait for a few seconds before retrying.
