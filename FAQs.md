@@ -1,4 +1,3 @@
-# FAQs
 Please refer to the following FAQs before requesting for support.
 
 ### 1. I want to use the plugin only for the admin shops, is there a way to disable normal users from creating custom shops?
