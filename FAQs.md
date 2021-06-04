@@ -12,3 +12,6 @@ Custom shops are essentially armor stands embedded in barrier blocks, and armor 
 
 ### 4. Why can't I view some of the custom texture when updating to a newer version?
 It is likely due to user having the textures loaded locally while the server updates. Try reloading the textures using `F3 + T`.
+
+### 5. I want to create an admin shop without having it counted towards my total shop count. Is that possible?
+Yes, you can reduce a player's total shop count manually by running `/customshop setcount <player> <count>`. Be reminded to correct back the shop count when it decreases on the admin shop's removal.
