@@ -1,3 +1,13 @@
+## Table of Content
+
+|**Type of Shop**|**Content**|
+|-|-|
+|[Vending Machines](https://github.com/zhenghanlee/CustomShop/wiki/How-to-Use-Custom-Shops/)|Steps to buy items|
+||Steps to list items|
+|Newt's Briefcase|Steps to buy/sell items|
+||Steps to list items|
+||Steps to remove shops|
+
 ## Vending Machines
 
 A shop design with 27 available slots used only for selling items. The shop is capable of selling different types of items at once, each with its own price.
@@ -20,7 +30,7 @@ A shop design with 27 available slots used only for selling items. The shop is c
 
 A shop capable of holding virtually as many items of the same type as you want (the real limit being Java's Integer.MAX_VALUE, 2 147 483 647). This shop can be used for both selling or buying.
 
-### Steps to buy/sell item from/to shops
+### Steps to buy/sell items
 
 1.  Right click on the briefcase.
 2.  Select the item to buy/sell.
