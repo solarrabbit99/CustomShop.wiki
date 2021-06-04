@@ -47,5 +47,5 @@ A shop capable of holding virtually as many items of the same type as you want (
 
 ### Steps to remove shops
 
-1.  Ensure no stock remain in the shop. You can remove items from shop by sneaking + punching the briefcase with the empty main hand and clicking on 'Retrieve Items'.
+1.  **[Important]** Ensure no stock remain in the shop. You can remove items from shop by sneaking + punching the briefcase with the empty main hand and clicking on 'Retrieve Items'.
 2.  Break the shop by hand or command. If items are not removed as per step 1, the number of items dropped by the shop when broken is limited by the capacity of the player who broke it.
