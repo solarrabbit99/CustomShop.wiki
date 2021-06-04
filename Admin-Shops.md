@@ -10,4 +10,4 @@ Admins/OPs can create admin custom shops using `/customshop newadminshop`. The r
 
 * Only players with `customshop.admin` permission node is able to create/destroy admin shops.
 * Admin shops are still owned by the player who created it, and counted towards the player's total shop count.
-* Players stripped of `customshop.admin` permission after creating an admin shop will not be able to destroy them.
+* Players stripped of `customshop.admin` permission after creating an admin shop will not be able to destroy or list items for them.
