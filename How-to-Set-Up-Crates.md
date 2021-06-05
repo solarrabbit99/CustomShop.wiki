@@ -83,4 +83,4 @@ CustomShop:
 
 ```
 
-I have tested the above with the latest version of Crate Reloaded (the premium version) and noticed no-returning of rewards due to invalid command for the first few times (around 4 times) after performing a `/cr reload`. So do try it out a few times when setting up until the rewards start rolling in.
+I have tested the above with the latest version of Crate Reloaded (the premium version) and noticed no-returning of rewards due to invalid command for the first few rounds (around 4) after performing a `/cr reload`. So do try it out a few times when setting up until the rewards start rolling in.
