@@ -1,1 +1,1 @@
-Welcome to the CustomShops wiki! This wiki serves as a guide/documentation for both server owners and players.
+Welcome to CustomShop's wiki! This wiki serves as a guide/documentation for both server owners and players.
