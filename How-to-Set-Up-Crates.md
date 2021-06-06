@@ -1,6 +1,6 @@
 ## Introduction
 
-From Beta 2.4 onwards, CustomShop will no longer be handling key & crates. It has always been decided this way. Server owners should use proper crate plugins such as Mystery Crate (aka Crate Reloaded). However, CustomShop will still be keeping track of players' shop designs unlock statuses. For unlock statuses to even take effect, make sure you have set `unlock-all` in _config.yml_ to **false**.
+From Beta 2.4 onwards, CustomShop will no longer be handling key & crates. It has always been decided this way. Server owners should use proper crate plugins such as Mystery Crate (aka Crate Reloaded). However, CustomShop will still be keeping track of players' shop designs unlock statuses. For unlock statuses to take effect, make sure you have set `unlock-all` in _config.yml_ to **false**.
 
 ## Crate Rewards
 
