@@ -1,6 +1,6 @@
 ## Introduction
 
-From Beta 2.4 onwards, CustomShop will no longer be handling key & crates. It has always been decided this way. Server owners should use proper crate plugins such as Mystery Crate (aka Crate Reloaded). However, CustomShop will still be keeping track of players' shop designs unlock statuses. For unlock statuses to take effect, set `unlock-all` in _config.yml_ to **false**.
+From Beta 2.4 onwards, CustomShop will no longer be handling key & crates. It has always been decided this way. Server owners should use proper crate plugins such as Crate Reloaded (Mystery Crate) or CratesPlus (examples given below). However, CustomShop will still be keeping track of players' shop designs unlock statuses. For unlock statuses to take effect, set `unlock-all` in _config.yml_ to **false**.
 
 ## Crate Rewards
 
@@ -24,7 +24,7 @@ The plugin provides a way to give player rewards through a simpler command, `/cu
 
 ![Crate Reloaded Example](https://i.imgur.com/x6mHfOi.png)
 
-This is an example of a crate configuration that can be used in Premium Crate Reloaded's `crate.yml` for Beta 2.5 onwards.
+This is an example of a crate configuration that can be used in Premium Crate Reloaded's `crate.yml`.
 
 ```
 # -------------------------------------------------------------------------------------------------------------------
@@ -88,6 +88,253 @@ CustomShop:
       - "unique:(), chance:(1), cmd:(customshop givehead {player} 209), display:(paper{CustomModelData:209} 1 name:&6Amethyst_Newt's_Briefcase)"
 
 ```
+
+## CratesPlus example
+
+![CratesPlus Example](https://i.imgur.com/SThE5zv.png)
+
+This is an example of a crate configuration that can be used in CratesPlus's `config.yml`.
+
+```
+Crates:
+  CustomShop:
+    Type: KeyCrate
+    Knockback: 0
+    Broadcast: false
+    Firework: true
+    Color: DARK_GREEN
+    Block: CHEST
+    Preview: true
+    Cooldown: 1
+    Hide Percentages: true
+    Permission: cratesplus.crate.cratename
+    Hologram Text:
+      - Hologram Line 1
+      - Hologram Line 2
+    Key:
+      Item: TRIPWIRE_HOOK
+      Name: "%type% Crate Key"
+      Enchanted: true
+    Winnings:
+      "1":
+        Type: COMMAND
+        Item Type: PAPER
+        Percentage: 1
+        Commands:
+          - customshop givehead %name% 101
+        Name: "&6Wooden Vending Machine"
+        Metadata:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          custom-model-data: 101
+        Amount: 1
+      "2":
+        Type: COMMAND
+        Item Type: PAPER
+        Percentage: 1
+        Commands:
+          - customshop givehead %name% 102
+        Name: "&6Stone Vending Machine"
+        Metadata:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          custom-model-data: 102
+        Amount: 1
+      "3":
+        Type: COMMAND
+        Item Type: PAPER
+        Percentage: 1
+        Commands:
+          - customshop givehead %name% 103
+        Name: "&6Nether Vending Machine"
+        Metadata:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          custom-model-data: 103
+        Amount: 1
+      "4":
+        Type: COMMAND
+        Item Type: PAPER
+        Percentage: 1
+        Commands:
+          - customshop givehead %name% 104
+        Name: "&6Sand Vending Machine"
+        Metadata:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          custom-model-data: 104
+        Amount: 1
+      "5":
+        Type: COMMAND
+        Item Type: PAPER
+        Percentage: 1
+        Commands:
+          - customshop givehead %name% 105
+        Name: "&6Prismarine Vending Machine"
+        Metadata:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          custom-model-data: 105
+        Amount: 1
+      "6":
+        Type: COMMAND
+        Item Type: PAPER
+        Percentage: 1
+        Commands:
+          - customshop givehead %name% 106
+        Name: "&6Ice Vending Machine"
+        Metadata:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          custom-model-data: 106
+        Amount: 1
+      "7":
+        Type: COMMAND
+        Item Type: PAPER
+        Percentage: 1
+        Commands:
+          - customshop givehead %name% 107
+        Name: "&6Blackstone Vending Machine"
+        Metadata:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          custom-model-data: 107
+        Amount: 1
+      "8":
+        Type: COMMAND
+        Item Type: PAPER
+        Percentage: 1
+        Commands:
+          - customshop givehead %name% 108
+        Name: "&6Copper Vending Machine"
+        Metadata:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          custom-model-data: 108
+        Amount: 1
+      "9":
+        Type: COMMAND
+        Item Type: PAPER
+        Percentage: 1
+        Commands:
+          - customshop givehead %name% 109
+        Name: "&6Amethyst Vending Machine"
+        Metadata:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          custom-model-data: 109
+        Amount: 1
+      "10":
+        Type: COMMAND
+        Item Type: PAPER
+        Percentage: 1
+        Commands:
+          - customshop givehead %name% 201
+        Name: "&6Wooden Newt's Briefcase"
+        Metadata:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          custom-model-data: 201
+        Amount: 1
+      "11":
+        Type: COMMAND
+        Item Type: PAPER
+        Percentage: 1
+        Commands:
+          - customshop givehead %name% 202
+        Name: "&6Stone Newt's Briefcase"
+        Metadata:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          custom-model-data: 202
+        Amount: 1
+      "12":
+        Type: COMMAND
+        Item Type: PAPER
+        Percentage: 1
+        Commands:
+          - customshop givehead %name% 203
+        Name: "&6Nether Newt's Briefcase"
+        Metadata:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          custom-model-data: 203
+        Amount: 1
+      "13":
+        Type: COMMAND
+        Item Type: PAPER
+        Percentage: 1
+        Commands:
+          - customshop givehead %name% 204
+        Name: "&6Sand Newt's Briefcase"
+        Metadata:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          custom-model-data: 204
+        Amount: 1
+      "14":
+        Type: COMMAND
+        Item Type: PAPER
+        Percentage: 1
+        Commands:
+          - customshop givehead %name% 205
+        Name: "&6Prismarine Newt's Briefcase"
+        Metadata:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          custom-model-data: 205
+        Amount: 1
+      "15":
+        Type: COMMAND
+        Item Type: PAPER
+        Percentage: 1
+        Commands:
+          - customshop givehead %name% 206
+        Name: "&6Ice Newt's Briefcase"
+        Metadata:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          custom-model-data: 206
+        Amount: 1
+      "16":
+        Type: COMMAND
+        Item Type: PAPER
+        Percentage: 1
+        Commands:
+          - customshop givehead %name% 207
+        Name: "&6Blackstone Newt's Briefcase"
+        Metadata:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          custom-model-data: 207
+        Amount: 1
+      "17":
+        Type: COMMAND
+        Item Type: PAPER
+        Percentage: 1
+        Commands:
+          - customshop givehead %name% 208
+        Name: "&6Copper Newt's Briefcase"
+        Metadata:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          custom-model-data: 208
+        Amount: 1
+      "18":
+        Type: COMMAND
+        Item Type: PAPER
+        Percentage: 1
+        Commands:
+          - customshop givehead %name% 209
+        Name: "&6Amethyst Newt's Briefcase"
+        Metadata:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          custom-model-data: 209
+        Amount: 1
+```
+
+## Legacy Version
 
 This is an example of a crate configuration that can be used in Premium Crate Reloaded's `crate.yml` for Beta 2.4.
 
