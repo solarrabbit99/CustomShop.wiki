@@ -17,3 +17,6 @@ Yes, you can reduce a player's total shop count manually by running `/customshop
 
 ### 6. How was I able to break custom shop after getting stripped of the `customshop.admin` permission **OR** unable to break custom shops after obtaining the permission?
 Permissions may take some time to reload. Wait for a few seconds before retrying.
+
+### 7. Why can't non-op/non-admin players interact with shops while holding certain items?
+Be aware that non-op players might not be able to interact with custom shops located near world spawn with empty hands, or while holding certain items due to vanilla world spawn protection.
