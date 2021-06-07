@@ -9,7 +9,7 @@ No, they are soft-dependencies whose build/destroy permissions are supported by 
 ### 3. Why are custom shops disappearing, leaving only barrier blocks behind?
 Custom shops are essentially armor stands embedded in barrier blocks, and armor stands are entities. Ensure that you do not have other plugins deleting armor stand entities.
 
-### 4. Why can't I view some of the custom texture when updating to a newer version?
+### 4. Why can't I view some of the custom textures when updating to a newer version?
 It is likely due to user having the textures loaded locally while the server updates. Try reloading the textures using `F3 + T`.
 
 ### 5. I want to create an admin shop without having it counted towards my total shop count. Is that possible?
