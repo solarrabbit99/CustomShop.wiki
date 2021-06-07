@@ -4,6 +4,8 @@ From Beta 2.4 onwards, CustomShop will no longer be handling key & crates. It ha
 
 ## Crate Rewards
 
+### Conditions
+
 CustomShop listens to block placement events for unlocking shop designs. The block must:
 
 1. Be a player head of any design
@@ -14,11 +16,80 @@ Set your rewards adhering to the above. Other than that, do whatever you want.
 
 Upon placement of the player head, the player will be prompted to place the head again as a confirmation. If player has already the shop design unlocked, the player head will not be consumed.
 
+### CustomShop Command
+
+The plugin provides a way to give player rewards through a simpler command, `/customshop givehead <player> <model_data> [url]`. **url** is an optional argument if you want another [custom player head design](https://minecraft-heads.com/custom-heads/). The url can be found at the bottom of any design's page (starting with `http://textures.minecraft.net/texture/...`).
+
 ## Crate Reloaded Example
 
 ![Crate Reloaded Example](https://i.imgur.com/x6mHfOi.png)
 
-This is an example of a crate configuration that can be used in Premium Crate Reloaded's `crate.yml`.
+This is an example of a crate configuration that can be used in Premium Crate Reloaded's `crate.yml` for Beta 2.5 onwards.
+
+```
+# -------------------------------------------------------------------------------------------------------------------
+# An example of CustomShop Crate configuration
+CustomShop:
+  type: KEYCRATE # Set this crate to a block, and players may right click the block to use "keys"
+  item: "TRIPWIRE_HOOK 1 name:&c[&6CustomShop_Key&c] lore:&8Right_click_on_crate_to_receive_a_shop! glow:true"
+  animation: "ROULETTE"
+  end-animation: "RANDOM"
+  display-name: "&5&lCustomShop Crate"
+  holographic:
+    - "{crate-name}"
+    - "{lore:1}"
+  confirmation:
+    enabled: false
+    accept-button: "GREEN_STAINED_GLASS_PANE 1 name:&aYes lore:&fClick_here_to_open_{crate}!"
+    decline-button: "RED_STAINED_GLASS_PANE 1 name:&4No"
+  preview:
+    enabled: true
+    rows: 2
+  buy:
+    enabled: false
+    cost: 0
+  message:
+    open: "{p}&eYou have opened the CustomShop Crate and obtained {item}&e!"
+    broadcast: "{p}&e{player} opened the CustomShop Crate and obtained {item}&e!"
+  effect:
+    1:
+      class: DiscoBall
+      category: PERSISTENT
+      relativeOffset: "0,2,0"
+    2:
+      class: Sound
+      category: ANIMATION
+      sound: BLOCK_LEVER_CLICK
+    3:
+      class: Sound
+      sound: ENTITY_PLAYER_LEVELUP
+      category: END
+  reward:
+    minimum-rewards: 1
+    maximum-rewards: 1
+    rewards:
+      - "unique:(), chance:(1), cmd:(customshop givehead {player} 101), display:(paper{CustomModelData:101} 1 name:&6Wooden_Vending_Machine)"
+      - "unique:(), chance:(1), cmd:(customshop givehead {player} 102), display:(paper{CustomModelData:102} 1 name:&6Stone_Vending_Machine)"
+      - "unique:(), chance:(1), cmd:(customshop givehead {player} 103), display:(paper{CustomModelData:103} 1 name:&6Nether_Vending_Machine)"
+      - "unique:(), chance:(1), cmd:(customshop givehead {player} 104), display:(paper{CustomModelData:104} 1 name:&6Sand_Vending_Machine)"
+      - "unique:(), chance:(1), cmd:(customshop givehead {player} 105), display:(paper{CustomModelData:105} 1 name:&6Prismarine_Vending_Machine)"
+      - "unique:(), chance:(1), cmd:(customshop givehead {player} 106), display:(paper{CustomModelData:106} 1 name:&6Ice_Vending_Machine)"
+      - "unique:(), chance:(1), cmd:(customshop givehead {player} 107), display:(paper{CustomModelData:107} 1 name:&6Blackstone_Vending_Machine)"
+      - "unique:(), chance:(1), cmd:(customshop givehead {player} 108), display:(paper{CustomModelData:108} 1 name:&6Copper_Vending_Machine)"
+      - "unique:(), chance:(1), cmd:(customshop givehead {player} 109), display:(paper{CustomModelData:109} 1 name:&6Amethyst_Vending_Machine)"
+      - "unique:(), chance:(1), cmd:(customshop givehead {player} 201), display:(paper{CustomModelData:201} 1 name:&6Wooden_Newt's_Briefcase)"
+      - "unique:(), chance:(1), cmd:(customshop givehead {player} 202), display:(paper{CustomModelData:202} 1 name:&6Stone_Newt's_Briefcase)"
+      - "unique:(), chance:(1), cmd:(customshop givehead {player} 203), display:(paper{CustomModelData:203} 1 name:&6Nether_Newt's_Briefcase)"
+      - "unique:(), chance:(1), cmd:(customshop givehead {player} 204), display:(paper{CustomModelData:204} 1 name:&6Sand_Newt's_Briefcase)"
+      - "unique:(), chance:(1), cmd:(customshop givehead {player} 205), display:(paper{CustomModelData:205} 1 name:&6Prismarine_Newt's_Briefcase)"
+      - "unique:(), chance:(1), cmd:(customshop givehead {player} 206), display:(paper{CustomModelData:206} 1 name:&6Ice_Newt's_Briefcase)"
+      - "unique:(), chance:(1), cmd:(customshop givehead {player} 207), display:(paper{CustomModelData:207} 1 name:&6Blackstone_Newt's_Briefcase)"
+      - "unique:(), chance:(1), cmd:(customshop givehead {player} 208), display:(paper{CustomModelData:208} 1 name:&6Copper_Newt's_Briefcase)"
+      - "unique:(), chance:(1), cmd:(customshop givehead {player} 209), display:(paper{CustomModelData:209} 1 name:&6Amethyst_Newt's_Briefcase)"
+
+```
+
+This is an example of a crate configuration that can be used in Premium Crate Reloaded's `crate.yml` for Beta 2.4.
 
 ```
 # -------------------------------------------------------------------------------------------------------------------
