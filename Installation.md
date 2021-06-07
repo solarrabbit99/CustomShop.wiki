@@ -51,7 +51,7 @@ The following IDs for both `Material.PAPER` and `Material.PLAYER_HEAD` are used 
 
 ### Inventory Title
 
-The plugin uses two following inventory titles, and it is crucial for them to be unique to the plugin. Check if they conflict with other plugins. This is for `english` settings, check their names in the corresponding [language YAML files](https://github.com/zhenghanlee/CustomShop/tree/master/src/main/resources) if they are used.
+The plugin uses two following inventory titles, and it is crucial for them to be unique to the plugin. Check if they conflict with other plugins. This is for `english` settings, check their names in the corresponding [language YAML files](https://github.com/zhenghanlee/CustomShop/tree/master/src/main/resources) if other languages are used.
 
 1. `§e§lCustom Shops`
 2. `§e§lAdmin Custom Shops`
