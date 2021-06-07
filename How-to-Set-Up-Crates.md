@@ -24,7 +24,7 @@ The plugin provides a way to give player rewards through a simpler command, `/cu
 
 ![Crate Reloaded Example](https://i.imgur.com/x6mHfOi.png)
 
-This is an example of a crate configuration that can be used in Premium Crate Reloaded's `crate.yml`.
+This is an example of a crate configuration that can be used in Crate Reloaded's `crate.yml` (As far as I know, only the premium version supports custom model data, refer below for free alternative, CratesPlus).
 
 ```
 # -------------------------------------------------------------------------------------------------------------------
