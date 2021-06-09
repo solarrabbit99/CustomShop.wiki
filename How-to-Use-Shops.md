@@ -11,15 +11,15 @@
 ## Vending Machines
 
 <p align="center">
-<img src="https://i.imgur.com/k9MRtyx.png" width="100"/>
-<img src="https://i.imgur.com/fvCBhi3.png" width="100"/>
-<img src="https://i.imgur.com/hVz4AJz.png" width="100"/>
-<img src="https://i.imgur.com/p3DoI0m.png" width="100"/>
-<img src="https://i.imgur.com/xL8a4SQ.png" width="100"/>
-<img src="https://i.imgur.com/7aD6xOF.png" width="100"/>
-<img src="https://i.imgur.com/y9jYH6i.png" width="100"/>
-<img src="https://i.imgur.com/vmHiPA1.png" width="100"/>
-<img src="https://i.imgur.com/dvFdAu2.png" width="100"/>
+<img src="https://i.imgur.com/k9MRtyx.png" width="75"/>
+<img src="https://i.imgur.com/fvCBhi3.png" width="75"/>
+<img src="https://i.imgur.com/hVz4AJz.png" width="75"/>
+<img src="https://i.imgur.com/p3DoI0m.png" width="75"/>
+<img src="https://i.imgur.com/xL8a4SQ.png" width="75"/>
+<img src="https://i.imgur.com/7aD6xOF.png" width="75"/>
+<img src="https://i.imgur.com/y9jYH6i.png" width="75"/>
+<img src="https://i.imgur.com/vmHiPA1.png" width="75"/>
+<img src="https://i.imgur.com/dvFdAu2.png" width="75"/>
 </p>
 
 A shop design with 27 available slots used only for selling items. The shop is capable of selling different types of items at once, each with its own price.
@@ -41,15 +41,15 @@ A shop design with 27 available slots used only for selling items. The shop is c
 ## Newt's Briefcase
 
 <p align="center">
-<img src="https://i.imgur.com/soK7Y7L.png" width="100"></a>
-<img src="https://i.imgur.com/bFFDlsm.png" width="100"></a>
-<img src="https://i.imgur.com/mUPWOaR.png" width="100"></a>
-<img src="https://i.imgur.com/JTlBSW6.png" width="100"></a>
-<img src="https://i.imgur.com/2PvOCUg.png" width="100"></a>
-<img src="https://i.imgur.com/zWdzADb.png" width="100"></a>
-<img src="https://i.imgur.com/7W8Di4O.png" width="100"></a>
-<img src="https://i.imgur.com/Eni93wR.png" width="100"></a>
-<img src="https://i.imgur.com/VR8mnm3.png" width="100"></a>
+<img src="https://i.imgur.com/soK7Y7L.png" width="75"></a>
+<img src="https://i.imgur.com/bFFDlsm.png" width="75"></a>
+<img src="https://i.imgur.com/mUPWOaR.png" width="75"></a>
+<img src="https://i.imgur.com/JTlBSW6.png" width="75"></a>
+<img src="https://i.imgur.com/2PvOCUg.png" width="75"></a>
+<img src="https://i.imgur.com/zWdzADb.png" width="75"></a>
+<img src="https://i.imgur.com/7W8Di4O.png" width="75"></a>
+<img src="https://i.imgur.com/Eni93wR.png" width="75"></a>
+<img src="https://i.imgur.com/VR8mnm3.png" width="75"></a>
 </p>
 
 A shop capable of holding virtually as many items of the same type as you want (the real limit being Java's Integer.MAX_VALUE, 2 147 483 647). This shop can be used for both selling or buying.
