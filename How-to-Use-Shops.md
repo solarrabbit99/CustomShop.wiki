@@ -30,6 +30,60 @@ A shop design with 27 available slots used only for selling items. The shop is c
 
 A shop capable of holding virtually as many items of the same type as you want (the real limit being Java's Integer.MAX_VALUE, 2 147 483 647). This shop can be used for both selling or buying.
 
+<table style="margin: auto; text-align: center; max-width: 100%;">
+<tbody><tr>
+<td>
+<a href="https://imgur.com/soK7Y7L" title="Wooden Newt's Briefcase">
+<img src="https://i.imgur.com/soK7Y7L.png" width="128"></a>
+</td>
+<td>
+<a href="https://imgur.com/bFFDlsm" title="Stone Newt's Briefcase">
+<img src="https://i.imgur.com/bFFDlsm.png" width="128"></a>
+</td>
+<td>
+<a href="https://imgur.com/mUPWOaR" title="Nether Newt's Briefcase">
+<img src="https://i.imgur.com/mUPWOaR.png" width="128"></a>
+</td>
+<td>
+<a href="https://imgur.com/JTlBSW6" title="Sand Newt's Briefcase">
+<img src="https://i.imgur.com/JTlBSW6.png" width="128"></a>
+</td>
+<td>
+<a href="https://imgur.com/2PvOCUg" title="Prismarine Newt's Briefcase">
+<img src="https://i.imgur.com/2PvOCUg.png" width="128"></a>
+</td></tr>
+<tr>
+<td>Wooden Newt's Briefcase</td>
+<td>Stone Newt's Briefcase</td>
+<td>Nether Newt's Briefcase</td>
+<td>Sand Newt's Briefcase</td>
+<td>Prismarine Newt's Briefcase</td>
+</tr>
+<tr>
+<td>
+<a href="https://imgur.com/zWdzADb" title="Ice Newt's Briefcase">
+<img src="https://i.imgur.com/zWdzADb.png" width="128"></a>
+</td>
+<td>
+<a href="https://imgur.com/7W8Di4O" title="Blackstone Newt's Briefcase">
+<img src="https://i.imgur.com/7W8Di4O.png" width="128"></a>
+</td>
+<td>
+<a href="https://imgur.com/Eni93wR" title="Copper Newt's Briefcase">
+<img src="https://i.imgur.com/Eni93wR.png" width="128"></a>
+</td>
+<td>
+<a href="https://imgur.com/VR8mnm3" title="Amethyst Vending Machine">
+<img src="https://i.imgur.com/VR8mnm3.png" width="128"></a>
+</td></tr>
+<tr>
+<td>Ice Newt's Briefcase</td>
+<td>Blackstone Newt's Briefcase</td>
+<td>Copper Newt's Briefcase</td>
+<td>Amethyst Newt's Briefcase</td>
+</tr>
+</tbody></table>
+
 ### Steps to buy/sell items
 
 1.  Right click on the briefcase.
@@ -42,6 +96,9 @@ A shop capable of holding virtually as many items of the same type as you want (
 1.  Sneak + punch the briefcase that you own with **item in main hand**.
 2.  Type the price that you want to sell/buy it for in chat. (Price limited to $21.47M)
 3.  Sneak + punch the briefcase again with the **empty main hand**.
+
+![Newt's Briefcase Settings](https://i.imgur.com/3gv6CPf.png)
+
 4.  Interact with the GUI configure shop settings. (Toggle sell/buy, change price, add items, retrieve items)
 5.  Note that shops do not register items on off-hand/left-hand when adding items to shop.
 
