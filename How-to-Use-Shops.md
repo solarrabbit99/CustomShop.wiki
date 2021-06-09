@@ -66,9 +66,6 @@ A shop capable of holding virtually as many items of the same type as you want (
 1.  Sneak + punch the briefcase that you own with **item in main hand**.
 2.  Type the price that you want to sell/buy it for in chat. (Price limited to $21.47M)
 3.  Sneak + punch the briefcase again with the **empty main hand**.
-
-![Newt's Briefcase Settings](https://i.imgur.com/3gv6CPf.png)
-
 4.  Interact with the GUI configure shop settings. (Toggle sell/buy, change price, add items, retrieve items)
 5.  Note that shops do not register items on off-hand/left-hand when adding items to shop.
 
