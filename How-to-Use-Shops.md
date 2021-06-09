@@ -4,9 +4,12 @@
 |-|-|
 |[Vending Machines](https://github.com/zhenghanlee/CustomShop/wiki/How-to-Use-Shops#vending-machines)|Steps to buy items|
 ||Steps to list items|
+||Steps to create shop|
+||Steps to remove shop|
 |[Newt's Briefcase](https://github.com/zhenghanlee/CustomShop/wiki/How-to-Use-Shops#newts-briefcase)|Steps to buy/sell items|
 ||Steps to list items|
-||Steps to remove shops|
+||Steps to create shop|
+||Steps to remove shop|
 
 ## Vending Machines
 
@@ -37,6 +40,15 @@ A shop design with 27 available slots used only for selling items. The shop is c
 3.  Close inventory view and sneak + punch the vending machine again with
     the **item in main hand**.
 4.  Type the price that you want to sell it for in chat. (Price limited to $21.47M)
+
+### Steps to create shop
+
+1.  Run `/customshop newshop`.
+2.  Select the design that you wish to use.
+
+### Steps to remove shop
+
+1.  Break the shop by hand.
 
 ## Newt's Briefcase
 
@@ -69,7 +81,12 @@ A shop capable of holding virtually as many items of the same type as you want (
 4.  Interact with the GUI configure shop settings. (Toggle sell/buy, change price, add items, retrieve items)
 5.  Note that shops do not register items on off-hand/left-hand when adding items to shop.
 
-### Steps to remove shops
+### Steps to create shop
+
+1.  Run `/customshop newshop`.
+2.  Select the design that you wish to use.
+
+### Steps to remove shop
 
 1.  **[Important]** Ensure no stock remain in the shop. You can remove items from shop by sneaking + punching the briefcase with the empty main hand and clicking on 'Retrieve Items'.
 2.  Break the shop by hand.
