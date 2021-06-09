@@ -2,7 +2,7 @@
 
 |**Type of Shop**|**Content**|
 |-|-|
-|[Vending Machines](https://github.com/zhenghanlee/CustomShop/wiki/How-to-Use-Shops#vending-machines)|Steps to buy items|
+|[Vending Machine](https://github.com/zhenghanlee/CustomShop/wiki/How-to-Use-Shops#vending-machines)|Steps to buy items|
 ||Steps to list items|
 ||Steps to create shop|
 ||Steps to remove shop|
@@ -11,7 +11,7 @@
 ||Steps to create shop|
 ||Steps to remove shop|
 
-## Vending Machines
+## Vending Machine
 
 <p align="center">
 <img src="https://i.imgur.com/k9MRtyx.png" width="75"/>
