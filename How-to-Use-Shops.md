@@ -10,6 +10,18 @@
 
 ## Vending Machines
 
+<p align="center">
+<img src="https://i.imgur.com/k9MRtyx.png" width="100"/>
+<img src="https://i.imgur.com/fvCBhi3.png" width="100"/>
+<img src="https://i.imgur.com/hVz4AJz.png" width="100"/>
+<img src="https://i.imgur.com/p3DoI0m.png" width="100"/>
+<img src="https://i.imgur.com/xL8a4SQ.png" width="100"/>
+<img src="https://i.imgur.com/7aD6xOF.png" width="100"/>
+<img src="https://i.imgur.com/y9jYH6i.png" width="100"/>
+<img src="https://i.imgur.com/vmHiPA1.png" width="100"/>
+<img src="https://i.imgur.com/dvFdAu2.png" width="100"/>
+</p>
+
 A shop design with 27 available slots used only for selling items. The shop is capable of selling different types of items at once, each with its own price.
 
 ### Steps to buy items
@@ -28,61 +40,19 @@ A shop design with 27 available slots used only for selling items. The shop is c
 
 ## Newt's Briefcase
 
-A shop capable of holding virtually as many items of the same type as you want (the real limit being Java's Integer.MAX_VALUE, 2 147 483 647). This shop can be used for both selling or buying.
+<p align="center">
+<img src="https://i.imgur.com/soK7Y7L.png" width="100"></a>
+<img src="https://i.imgur.com/bFFDlsm.png" width="100"></a>
+<img src="https://i.imgur.com/mUPWOaR.png" width="100"></a>
+<img src="https://i.imgur.com/JTlBSW6.png" width="100"></a>
+<img src="https://i.imgur.com/2PvOCUg.png" width="100"></a>
+<img src="https://i.imgur.com/zWdzADb.png" width="100"></a>
+<img src="https://i.imgur.com/7W8Di4O.png" width="100"></a>
+<img src="https://i.imgur.com/Eni93wR.png" width="100"></a>
+<img src="https://i.imgur.com/VR8mnm3.png" width="100"></a>
+</p>
 
-<table style="margin: auto; text-align: center; max-width: 100%;">
-<tbody><tr>
-<td>
-<a href="https://imgur.com/soK7Y7L" title="Wooden Newt's Briefcase">
-<img src="https://i.imgur.com/soK7Y7L.png" width="128"></a>
-</td>
-<td>
-<a href="https://imgur.com/bFFDlsm" title="Stone Newt's Briefcase">
-<img src="https://i.imgur.com/bFFDlsm.png" width="128"></a>
-</td>
-<td>
-<a href="https://imgur.com/mUPWOaR" title="Nether Newt's Briefcase">
-<img src="https://i.imgur.com/mUPWOaR.png" width="128"></a>
-</td>
-<td>
-<a href="https://imgur.com/JTlBSW6" title="Sand Newt's Briefcase">
-<img src="https://i.imgur.com/JTlBSW6.png" width="128"></a>
-</td>
-<td>
-<a href="https://imgur.com/2PvOCUg" title="Prismarine Newt's Briefcase">
-<img src="https://i.imgur.com/2PvOCUg.png" width="128"></a>
-</td></tr>
-<tr>
-<td>Wooden Newt's Briefcase</td>
-<td>Stone Newt's Briefcase</td>
-<td>Nether Newt's Briefcase</td>
-<td>Sand Newt's Briefcase</td>
-<td>Prismarine Newt's Briefcase</td>
-</tr>
-<tr>
-<td>
-<a href="https://imgur.com/zWdzADb" title="Ice Newt's Briefcase">
-<img src="https://i.imgur.com/zWdzADb.png" width="128"></a>
-</td>
-<td>
-<a href="https://imgur.com/7W8Di4O" title="Blackstone Newt's Briefcase">
-<img src="https://i.imgur.com/7W8Di4O.png" width="128"></a>
-</td>
-<td>
-<a href="https://imgur.com/Eni93wR" title="Copper Newt's Briefcase">
-<img src="https://i.imgur.com/Eni93wR.png" width="128"></a>
-</td>
-<td>
-<a href="https://imgur.com/VR8mnm3" title="Amethyst Vending Machine">
-<img src="https://i.imgur.com/VR8mnm3.png" width="128"></a>
-</td></tr>
-<tr>
-<td>Ice Newt's Briefcase</td>
-<td>Blackstone Newt's Briefcase</td>
-<td>Copper Newt's Briefcase</td>
-<td>Amethyst Newt's Briefcase</td>
-</tr>
-</tbody></table>
+A shop capable of holding virtually as many items of the same type as you want (the real limit being Java's Integer.MAX_VALUE, 2 147 483 647). This shop can be used for both selling or buying.
 
 ### Steps to buy/sell items
 
