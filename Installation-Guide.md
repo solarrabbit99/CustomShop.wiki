@@ -2,7 +2,7 @@
 
 ### Dependencies
 
-The plugin requires **ProtocolLib**, **Vault** and one of its supporting economy plugins to be enabled.
+The plugin requires **Vault** and one of its supporting economy plugins to be enabled.
 
 ### Soft-Dependencies
 
