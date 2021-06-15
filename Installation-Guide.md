@@ -10,7 +10,7 @@ The plugin supports the following:
 * ItemsAdder - download the [add-on](https://www.spigotmc.org/resources/customshop-itemsadder-add-on.93353/) to add compatibility.
 * **Towny** - supports Build & Destroy permissions, and configurable restriction to allow players to be able to create/remove shops only in shop plots. Players can still interact with shops regardless of area's ItemUse or Switch permissions.
 * **WorldGuard** - supports effective Build permissions for both creating and destroying shops.
-* **Lands** - supports block build and break flags for creating and destroying shops respectively.
+* **Lands** - supports BLOCK_BUILD and BLOCK_BREAK flags for creating and destroying shops respectively.
 * **ProtocolLib** - uses ProtocolLib as a soft-dependency for packet listeners to increase stability with the library and other plugins.
 
 ## Installation
