@@ -7,7 +7,7 @@ The plugin requires **Vault** and one of its supporting economy plugins to be en
 ### Soft-Dependencies
 
 The plugin supports the following:
-* ItemsAdder - download the [add-on](https://www.spigotmc.org/resources/customshop-itemsadder-add-on.93353/) to add compatibility.
+* **ItemsAdder** - download the [add-on](https://www.spigotmc.org/resources/customshop-itemsadder-add-on.93353/) to add compatibility.
 * **Towny** - supports Build & Destroy permissions, and configurable restriction to allow players to be able to create/remove shops only in shop plots. Players can still interact with shops regardless of area's ItemUse or Switch permissions.
 * **WorldGuard** - supports effective Build permissions for both creating and destroying shops.
 * **Lands** - supports BLOCK_BUILD and BLOCK_BREAK flags for creating and destroying shops respectively.
