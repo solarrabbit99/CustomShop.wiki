@@ -18,7 +18,7 @@ Upon placement of the player head, the player will be prompted to place the head
 
 ### CustomShop Command
 
-The plugin provides a way to give player rewards through a simpler command, `/customshop givehead <player> <model_data> [url]`. **url** is an optional argument if you want another [custom player head design](https://minecraft-heads.com/custom-heads/). The url can be found at the bottom of any design's page (starting with `http://textures.minecraft.net/texture/...`).
+The plugin provides a way to give player rewards through a simpler console command, `/customshop givehead <player> <model_data> [url]`. **url** is an optional argument if you want another [custom player head design](https://minecraft-heads.com/custom-heads/). The url can be found at the bottom of any design's page (starting with `http://textures.minecraft.net/texture/...`).
 
 ## Crate Reloaded Example
 
