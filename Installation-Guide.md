@@ -22,7 +22,7 @@ The plugin supports the following:
 
 ## Deconflict Table (Custom Model IDs)
 
-The following IDs for both `Material.PAPER` and `Material.PLAYER_HEAD` are used for custom shops. Change **BOTH** the conflicting IDs in the items' JSON and the respective IDs in `config.yml`. _(You can safely ignore this if you have ItemsAdder installed)_
+The following IDs for both `Material.PAPER` and `Material.PLAYER_HEAD` are used for custom shops. If these model data conflicts with other plugins, change **BOTH** the conflicting IDs in the items' JSON and the respective IDs in `config.yml`. _(You can safely ignore this if you have ItemsAdder installed)_
 
 | **ID** | **Model**                  |
 | ------ | -------------------------- |
