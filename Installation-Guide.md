@@ -15,7 +15,7 @@ The plugin supports the following:
 
 ## Installation
 
-1. Download the zip folder in the [spigot page](https://www.spigotmc.org/resources/customshop-1-14-x-1-17.92629/) containing the latest version of the plugin .jar file and a resource pack folder called "Custom Textures".
+1. Download the zip folder in the [spigot page](https://www.spigotmc.org/resources/customshop-1-14-x-1-17.92629/) containing the latest version of the plugin .jar file and a resource pack folder called "CustomShop".
 2. Put the .jar file in your server's "plugins" folder.
 3. Combine the resource pack needed to render the custom shop's textures with your server resource pack or put it in your personal resource pack folder. _(Ignore this step if you have ItemsAdder installed, refer to the [ItemsAdder's Add-On](https://www.spigotmc.org/resources/customshop-itemsadder-add-on.93353/) instead)_
 4. Start/restart the server.
