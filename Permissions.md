@@ -1,8 +1,9 @@
 ### Default permissions
 -   `customshop.createshop` - User able to create non-admin custom shops. Set to true by default.
+-   `customshop.removeshop.break` - User able to remove shops by breaking.
 
 ### Admin permissions
--   `customshop.removeshop` - User able to remove shops without item drops.
+-   `customshop.removeshop.command` - User able to remove shops by command without item drops.
 -   `customshop.lockall` - User able to lock all custom shops of a player.
 -   `customshop.setcount` - User able to set the shop count of a player.
 -   `customshop.reload` - User able to reload configuration of the plugin.
