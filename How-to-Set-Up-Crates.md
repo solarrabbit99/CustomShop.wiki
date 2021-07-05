@@ -346,4 +346,4 @@ As of what I have tested, CratePlus supports ItemsAdder's items. You just have t
 4. Open up CratePlus's `config.yml` and change all winnings type to `COMMAND`
 5. Replicate the commands in the [previous section](https://github.com/zhenghanlee/CustomShop/wiki/How-to-Set-Up-Crates#cratesplus-example) into the configuration of the winnings
 
-Note: When setting the commands to execute for the winnings, disregard the custom model data given by ItemsAdder. Instead, we still execute `- cs givehead %name% 101` for Wooden Vending Machine, `- cs givehead %name% 102` for Stone Vending Machine etc.
+**Note**: When setting the commands to execute for the winnings, disregard the custom model data given by ItemsAdder. Instead, we still execute `- cs givehead %name% 101` for Wooden Vending Machine, `- cs givehead %name% 102` for Stone Vending Machine etc.
