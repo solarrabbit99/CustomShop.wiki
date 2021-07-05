@@ -2,6 +2,8 @@
 
 From Beta 2.4 onwards, CustomShop will no longer be handling key & crates. It has always been decided this way. Server owners should use proper crate plugins such as Crate Reloaded (Mystery Crate) or CratesPlus (examples given below). However, CustomShop will still be keeping track of players' shop designs unlock statuses. For unlock statuses to take effect, set `unlock-all` in _config.yml_ to **false**.
 
+For compatibility with ItemsAdder, [CratePlus](https://github.com/zhenghanlee/CustomShop/wiki/How-to-Set-Up-Crates#cratesplus-example) is recommended. Refer [here](https://github.com/zhenghanlee/CustomShop/wiki/How-to-Set-Up-Crates#itemsadder) for steps to set up crates with ItemsAdder.
+
 ## Crate Rewards
 
 ### Conditions
@@ -68,24 +70,24 @@ CustomShop:
     minimum-rewards: 1
     maximum-rewards: 1
     rewards:
-      - "unique:(), chance:(1), cmd:(customshop givehead {player} 101), display:(paper{CustomModelData:101} 1 name:&6Wooden_Vending_Machine)"
-      - "unique:(), chance:(1), cmd:(customshop givehead {player} 102), display:(paper{CustomModelData:102} 1 name:&6Stone_Vending_Machine)"
-      - "unique:(), chance:(1), cmd:(customshop givehead {player} 103), display:(paper{CustomModelData:103} 1 name:&6Nether_Vending_Machine)"
-      - "unique:(), chance:(1), cmd:(customshop givehead {player} 104), display:(paper{CustomModelData:104} 1 name:&6Sand_Vending_Machine)"
-      - "unique:(), chance:(1), cmd:(customshop givehead {player} 105), display:(paper{CustomModelData:105} 1 name:&6Prismarine_Vending_Machine)"
-      - "unique:(), chance:(1), cmd:(customshop givehead {player} 106), display:(paper{CustomModelData:106} 1 name:&6Ice_Vending_Machine)"
-      - "unique:(), chance:(1), cmd:(customshop givehead {player} 107), display:(paper{CustomModelData:107} 1 name:&6Blackstone_Vending_Machine)"
-      - "unique:(), chance:(1), cmd:(customshop givehead {player} 108), display:(paper{CustomModelData:108} 1 name:&6Copper_Vending_Machine)"
-      - "unique:(), chance:(1), cmd:(customshop givehead {player} 109), display:(paper{CustomModelData:109} 1 name:&6Amethyst_Vending_Machine)"
-      - "unique:(), chance:(1), cmd:(customshop givehead {player} 201), display:(paper{CustomModelData:201} 1 name:&6Wooden_Newt's_Briefcase)"
-      - "unique:(), chance:(1), cmd:(customshop givehead {player} 202), display:(paper{CustomModelData:202} 1 name:&6Stone_Newt's_Briefcase)"
-      - "unique:(), chance:(1), cmd:(customshop givehead {player} 203), display:(paper{CustomModelData:203} 1 name:&6Nether_Newt's_Briefcase)"
-      - "unique:(), chance:(1), cmd:(customshop givehead {player} 204), display:(paper{CustomModelData:204} 1 name:&6Sand_Newt's_Briefcase)"
-      - "unique:(), chance:(1), cmd:(customshop givehead {player} 205), display:(paper{CustomModelData:205} 1 name:&6Prismarine_Newt's_Briefcase)"
-      - "unique:(), chance:(1), cmd:(customshop givehead {player} 206), display:(paper{CustomModelData:206} 1 name:&6Ice_Newt's_Briefcase)"
-      - "unique:(), chance:(1), cmd:(customshop givehead {player} 207), display:(paper{CustomModelData:207} 1 name:&6Blackstone_Newt's_Briefcase)"
-      - "unique:(), chance:(1), cmd:(customshop givehead {player} 208), display:(paper{CustomModelData:208} 1 name:&6Copper_Newt's_Briefcase)"
-      - "unique:(), chance:(1), cmd:(customshop givehead {player} 209), display:(paper{CustomModelData:209} 1 name:&6Amethyst_Newt's_Briefcase)"
+      - "unique:(), chance:(1), cmd:(cs givehead {player} 101), display:(paper{CustomModelData:101} 1 name:&6Wooden_Vending_Machine)"
+      - "unique:(), chance:(1), cmd:(cs givehead {player} 102), display:(paper{CustomModelData:102} 1 name:&6Stone_Vending_Machine)"
+      - "unique:(), chance:(1), cmd:(cs givehead {player} 103), display:(paper{CustomModelData:103} 1 name:&6Nether_Vending_Machine)"
+      - "unique:(), chance:(1), cmd:(cs givehead {player} 104), display:(paper{CustomModelData:104} 1 name:&6Sand_Vending_Machine)"
+      - "unique:(), chance:(1), cmd:(cs givehead {player} 105), display:(paper{CustomModelData:105} 1 name:&6Prismarine_Vending_Machine)"
+      - "unique:(), chance:(1), cmd:(cs givehead {player} 106), display:(paper{CustomModelData:106} 1 name:&6Ice_Vending_Machine)"
+      - "unique:(), chance:(1), cmd:(cs givehead {player} 107), display:(paper{CustomModelData:107} 1 name:&6Blackstone_Vending_Machine)"
+      - "unique:(), chance:(1), cmd:(cs givehead {player} 108), display:(paper{CustomModelData:108} 1 name:&6Copper_Vending_Machine)"
+      - "unique:(), chance:(1), cmd:(cs givehead {player} 109), display:(paper{CustomModelData:109} 1 name:&6Amethyst_Vending_Machine)"
+      - "unique:(), chance:(1), cmd:(cs givehead {player} 201), display:(paper{CustomModelData:201} 1 name:&6Wooden_Newt's_Briefcase)"
+      - "unique:(), chance:(1), cmd:(cs givehead {player} 202), display:(paper{CustomModelData:202} 1 name:&6Stone_Newt's_Briefcase)"
+      - "unique:(), chance:(1), cmd:(cs givehead {player} 203), display:(paper{CustomModelData:203} 1 name:&6Nether_Newt's_Briefcase)"
+      - "unique:(), chance:(1), cmd:(cs givehead {player} 204), display:(paper{CustomModelData:204} 1 name:&6Sand_Newt's_Briefcase)"
+      - "unique:(), chance:(1), cmd:(cs givehead {player} 205), display:(paper{CustomModelData:205} 1 name:&6Prismarine_Newt's_Briefcase)"
+      - "unique:(), chance:(1), cmd:(cs givehead {player} 206), display:(paper{CustomModelData:206} 1 name:&6Ice_Newt's_Briefcase)"
+      - "unique:(), chance:(1), cmd:(cs givehead {player} 207), display:(paper{CustomModelData:207} 1 name:&6Blackstone_Newt's_Briefcase)"
+      - "unique:(), chance:(1), cmd:(cs givehead {player} 208), display:(paper{CustomModelData:208} 1 name:&6Copper_Newt's_Briefcase)"
+      - "unique:(), chance:(1), cmd:(cs givehead {player} 209), display:(paper{CustomModelData:209} 1 name:&6Amethyst_Newt's_Briefcase)"
 
 ```
 
@@ -121,7 +123,7 @@ Crates:
         Item Type: PAPER
         Percentage: 1
         Commands:
-          - customshop givehead %name% 101
+          - cs givehead %name% 101
         Name: "&6Wooden Vending Machine"
         Metadata:
           ==: ItemMeta
@@ -133,7 +135,7 @@ Crates:
         Item Type: PAPER
         Percentage: 1
         Commands:
-          - customshop givehead %name% 102
+          - cs givehead %name% 102
         Name: "&6Stone Vending Machine"
         Metadata:
           ==: ItemMeta
@@ -145,7 +147,7 @@ Crates:
         Item Type: PAPER
         Percentage: 1
         Commands:
-          - customshop givehead %name% 103
+          - cs givehead %name% 103
         Name: "&6Nether Vending Machine"
         Metadata:
           ==: ItemMeta
@@ -157,7 +159,7 @@ Crates:
         Item Type: PAPER
         Percentage: 1
         Commands:
-          - customshop givehead %name% 104
+          - cs givehead %name% 104
         Name: "&6Sand Vending Machine"
         Metadata:
           ==: ItemMeta
@@ -169,7 +171,7 @@ Crates:
         Item Type: PAPER
         Percentage: 1
         Commands:
-          - customshop givehead %name% 105
+          - cs givehead %name% 105
         Name: "&6Prismarine Vending Machine"
         Metadata:
           ==: ItemMeta
@@ -181,7 +183,7 @@ Crates:
         Item Type: PAPER
         Percentage: 1
         Commands:
-          - customshop givehead %name% 106
+          - cs givehead %name% 106
         Name: "&6Ice Vending Machine"
         Metadata:
           ==: ItemMeta
@@ -193,7 +195,7 @@ Crates:
         Item Type: PAPER
         Percentage: 1
         Commands:
-          - customshop givehead %name% 107
+          - cs givehead %name% 107
         Name: "&6Blackstone Vending Machine"
         Metadata:
           ==: ItemMeta
@@ -205,7 +207,7 @@ Crates:
         Item Type: PAPER
         Percentage: 1
         Commands:
-          - customshop givehead %name% 108
+          - cs givehead %name% 108
         Name: "&6Copper Vending Machine"
         Metadata:
           ==: ItemMeta
@@ -217,7 +219,7 @@ Crates:
         Item Type: PAPER
         Percentage: 1
         Commands:
-          - customshop givehead %name% 109
+          - cs givehead %name% 109
         Name: "&6Amethyst Vending Machine"
         Metadata:
           ==: ItemMeta
@@ -229,7 +231,7 @@ Crates:
         Item Type: PAPER
         Percentage: 1
         Commands:
-          - customshop givehead %name% 201
+          - cs givehead %name% 201
         Name: "&6Wooden Newt's Briefcase"
         Metadata:
           ==: ItemMeta
@@ -241,7 +243,7 @@ Crates:
         Item Type: PAPER
         Percentage: 1
         Commands:
-          - customshop givehead %name% 202
+          - cs givehead %name% 202
         Name: "&6Stone Newt's Briefcase"
         Metadata:
           ==: ItemMeta
@@ -253,7 +255,7 @@ Crates:
         Item Type: PAPER
         Percentage: 1
         Commands:
-          - customshop givehead %name% 203
+          - cs givehead %name% 203
         Name: "&6Nether Newt's Briefcase"
         Metadata:
           ==: ItemMeta
@@ -265,7 +267,7 @@ Crates:
         Item Type: PAPER
         Percentage: 1
         Commands:
-          - customshop givehead %name% 204
+          - cs givehead %name% 204
         Name: "&6Sand Newt's Briefcase"
         Metadata:
           ==: ItemMeta
@@ -277,7 +279,7 @@ Crates:
         Item Type: PAPER
         Percentage: 1
         Commands:
-          - customshop givehead %name% 205
+          - cs givehead %name% 205
         Name: "&6Prismarine Newt's Briefcase"
         Metadata:
           ==: ItemMeta
@@ -289,7 +291,7 @@ Crates:
         Item Type: PAPER
         Percentage: 1
         Commands:
-          - customshop givehead %name% 206
+          - cs givehead %name% 206
         Name: "&6Ice Newt's Briefcase"
         Metadata:
           ==: ItemMeta
@@ -301,7 +303,7 @@ Crates:
         Item Type: PAPER
         Percentage: 1
         Commands:
-          - customshop givehead %name% 207
+          - cs givehead %name% 207
         Name: "&6Blackstone Newt's Briefcase"
         Metadata:
           ==: ItemMeta
@@ -313,7 +315,7 @@ Crates:
         Item Type: PAPER
         Percentage: 1
         Commands:
-          - customshop givehead %name% 208
+          - cs givehead %name% 208
         Name: "&6Copper Newt's Briefcase"
         Metadata:
           ==: ItemMeta
@@ -325,7 +327,7 @@ Crates:
         Item Type: PAPER
         Percentage: 1
         Commands:
-          - customshop givehead %name% 209
+          - cs givehead %name% 209
         Name: "&6Amethyst Newt's Briefcase"
         Metadata:
           ==: ItemMeta
@@ -334,69 +336,14 @@ Crates:
         Amount: 1
 ```
 
-## Legacy Version
+## ItemsAdder
 
-This is an example of a crate configuration that can be used in Premium Crate Reloaded's `crate.yml` for Beta 2.4.
+As of what I have tested, CratePlus supports ItemsAdder's items. You just have to:
 
-```
-# -------------------------------------------------------------------------------------------------------------------
-# An example of CustomShop Crate configuration
-CustomShop:
-  type: KEYCRATE # Set this crate to a block, and players may right click the block to use "keys"
-  item: "TRIPWIRE_HOOK 1 name:&c[&6CustomShop_Key&c] lore:&8Right_click_on_crate_to_receive_a_shop! glow:true"
-  animation: "ROULETTE"
-  end-animation: "RANDOM"
-  display-name: "&5&lCustomShop Crate"
-  holographic:
-    - "{crate-name}"
-    - "{lore:1}"
-  confirmation:
-    enabled: false
-    accept-button: "GREEN_STAINED_GLASS_PANE 1 name:&aYes lore:&fClick_here_to_open_{crate}!"
-    decline-button: "RED_STAINED_GLASS_PANE 1 name:&4No"
-  preview:
-    enabled: true
-    rows: 2
-  buy:
-    enabled: false
-    cost: 0
-  message:
-    open: "{p}&eYou have opened the CustomShop Crate and obtained {item}&e!"
-    broadcast: "{p}&e{player} opened the CustomShop Crate and obtained {item}&e!"
-  effect:
-    1:
-      class: DiscoBall
-      category: PERSISTENT
-      relativeOffset: "0,2,0"
-    2:
-      class: Sound
-      category: ANIMATION
-      sound: BLOCK_LEVER_CLICK
-    3:
-      class: Sound
-      sound: ENTITY_PLAYER_LEVELUP
-      category: END
-  reward:
-    minimum-rewards: 1
-    maximum-rewards: 1
-    rewards:
-      - "unique:(), chance:(1), cmd:(give {player} minecraft:player_head{CustomModelData:101,SkullOwner:{Id:[I;-893508737,-1552592942,-1773711900,-1627534655],Properties:{textures:[{Value:'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzZlNjliMWM3ZTY5YmNkNDllZDk3NGY1YWMzNmVhMjc1ZWZhYmI4YzY0OWNiMmIxZmU5ZDZlYTYxNjZlYzMifX19'}]}},display:{Name:'{\"text\":\"&r&6Wooden Vending Machine\"}'}} 1), display:(paper{CustomModelData:101} 1 name:&r&6Wooden_Vending_Machine)"
-      - "unique:(), chance:(1), cmd:(give {player} minecraft:player_head{CustomModelData:102,SkullOwner:{Id:[I;-893508737,-1552592942,-1773711900,-1627534655],Properties:{textures:[{Value:'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzZlNjliMWM3ZTY5YmNkNDllZDk3NGY1YWMzNmVhMjc1ZWZhYmI4YzY0OWNiMmIxZmU5ZDZlYTYxNjZlYzMifX19'}]}},display:{Name:'{\"text\":\"&r&6Stone Vending Machine\"}'}} 1), display:(paper{CustomModelData:102} 1 name:&r&6Stone_Vending_Machine)"
-      - "unique:(), chance:(1), cmd:(give {player} minecraft:player_head{CustomModelData:103,SkullOwner:{Id:[I;-893508737,-1552592942,-1773711900,-1627534655],Properties:{textures:[{Value:'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzZlNjliMWM3ZTY5YmNkNDllZDk3NGY1YWMzNmVhMjc1ZWZhYmI4YzY0OWNiMmIxZmU5ZDZlYTYxNjZlYzMifX19'}]}},display:{Name:'{\"text\":\"&r&6Nether Vending Machine\"}'}} 1), display:(paper{CustomModelData:103} 1 name:&r&6Nether_Vending_Machine)"
-      - "unique:(), chance:(1), cmd:(give {player} minecraft:player_head{CustomModelData:104,SkullOwner:{Id:[I;-893508737,-1552592942,-1773711900,-1627534655],Properties:{textures:[{Value:'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzZlNjliMWM3ZTY5YmNkNDllZDk3NGY1YWMzNmVhMjc1ZWZhYmI4YzY0OWNiMmIxZmU5ZDZlYTYxNjZlYzMifX19'}]}},display:{Name:'{\"text\":\"&r&6Sand Vending Machine\"}'}} 1), display:(paper{CustomModelData:104} 1 name:&r&6Sand_Vending_Machine)"
-      - "unique:(), chance:(1), cmd:(give {player} minecraft:player_head{CustomModelData:105,SkullOwner:{Id:[I;-893508737,-1552592942,-1773711900,-1627534655],Properties:{textures:[{Value:'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzZlNjliMWM3ZTY5YmNkNDllZDk3NGY1YWMzNmVhMjc1ZWZhYmI4YzY0OWNiMmIxZmU5ZDZlYTYxNjZlYzMifX19'}]}},display:{Name:'{\"text\":\"&r&6Prismarine Vending Machine\"}'}} 1), display:(paper{CustomModelData:105} 1 name:&r&6Prismarine_Vending_Machine)"
-      - "unique:(), chance:(1), cmd:(give {player} minecraft:player_head{CustomModelData:106,SkullOwner:{Id:[I;-893508737,-1552592942,-1773711900,-1627534655],Properties:{textures:[{Value:'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzZlNjliMWM3ZTY5YmNkNDllZDk3NGY1YWMzNmVhMjc1ZWZhYmI4YzY0OWNiMmIxZmU5ZDZlYTYxNjZlYzMifX19'}]}},display:{Name:'{\"text\":\"&r&6Ice Vending Machine\"}'}} 1), display:(paper{CustomModelData:106} 1 name:&r&6Ice_Vending_Machine)"
-      - "unique:(), chance:(1), cmd:(give {player} minecraft:player_head{CustomModelData:107,SkullOwner:{Id:[I;-893508737,-1552592942,-1773711900,-1627534655],Properties:{textures:[{Value:'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzZlNjliMWM3ZTY5YmNkNDllZDk3NGY1YWMzNmVhMjc1ZWZhYmI4YzY0OWNiMmIxZmU5ZDZlYTYxNjZlYzMifX19'}]}},display:{Name:'{\"text\":\"&r&6Blackstone Vending Machine\"}'}} 1), display:(paper{CustomModelData:107} 1 name:&r&6Blackstone_Vending_Machine)"
-      - "unique:(), chance:(1), cmd:(give {player} minecraft:player_head{CustomModelData:108,SkullOwner:{Id:[I;-893508737,-1552592942,-1773711900,-1627534655],Properties:{textures:[{Value:'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzZlNjliMWM3ZTY5YmNkNDllZDk3NGY1YWMzNmVhMjc1ZWZhYmI4YzY0OWNiMmIxZmU5ZDZlYTYxNjZlYzMifX19'}]}},display:{Name:'{\"text\":\"&r&6Copper Vending Machine\"}'}} 1), display:(paper{CustomModelData:108} 1 name:&r&6Copper_Vending_Machine)"
-      - "unique:(), chance:(1), cmd:(give {player} minecraft:player_head{CustomModelData:109,SkullOwner:{Id:[I;-893508737,-1552592942,-1773711900,-1627534655],Properties:{textures:[{Value:'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzZlNjliMWM3ZTY5YmNkNDllZDk3NGY1YWMzNmVhMjc1ZWZhYmI4YzY0OWNiMmIxZmU5ZDZlYTYxNjZlYzMifX19'}]}},display:{Name:'{\"text\":\"&r&6Amethyst Vending Machine\"}'}} 1), display:(paper{CustomModelData:109} 1 name:&r&6Amethyst_Vending_Machine)"
-      - "unique:(), chance:(1), cmd:(give {player} minecraft:player_head{CustomModelData:201,SkullOwner:{Id:[I;-893508737,-1552592942,-1773711900,-1627534655],Properties:{textures:[{Value:'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzZlNjliMWM3ZTY5YmNkNDllZDk3NGY1YWMzNmVhMjc1ZWZhYmI4YzY0OWNiMmIxZmU5ZDZlYTYxNjZlYzMifX19'}]}},display:{Name:'{\"text\":\"&r&6Wooden Newt\\'s Briefcase\"}'}} 1), display:(paper{CustomModelData:201} 1 name:&r&6Wooden_Newt's_Briefcase)"
-      - "unique:(), chance:(1), cmd:(give {player} minecraft:player_head{CustomModelData:202,SkullOwner:{Id:[I;-893508737,-1552592942,-1773711900,-1627534655],Properties:{textures:[{Value:'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzZlNjliMWM3ZTY5YmNkNDllZDk3NGY1YWMzNmVhMjc1ZWZhYmI4YzY0OWNiMmIxZmU5ZDZlYTYxNjZlYzMifX19'}]}},display:{Name:'{\"text\":\"&r&6Stone Newt\\'s Briefcase\"}'}} 1), display:(paper{CustomModelData:202} 1 name:&r&6Stone_Newt's_Briefcase)"
-      - "unique:(), chance:(1), cmd:(give {player} minecraft:player_head{CustomModelData:203,SkullOwner:{Id:[I;-893508737,-1552592942,-1773711900,-1627534655],Properties:{textures:[{Value:'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzZlNjliMWM3ZTY5YmNkNDllZDk3NGY1YWMzNmVhMjc1ZWZhYmI4YzY0OWNiMmIxZmU5ZDZlYTYxNjZlYzMifX19'}]}},display:{Name:'{\"text\":\"&r&6Nether Newt\\'s Briefcase\"}'}} 1), display:(paper{CustomModelData:203} 1 name:&r&6Nether_Newt's_Briefcase)"
-      - "unique:(), chance:(1), cmd:(give {player} minecraft:player_head{CustomModelData:204,SkullOwner:{Id:[I;-893508737,-1552592942,-1773711900,-1627534655],Properties:{textures:[{Value:'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzZlNjliMWM3ZTY5YmNkNDllZDk3NGY1YWMzNmVhMjc1ZWZhYmI4YzY0OWNiMmIxZmU5ZDZlYTYxNjZlYzMifX19'}]}},display:{Name:'{\"text\":\"&r&6Sand Newt\\'s Briefcase\"}'}} 1), display:(paper{CustomModelData:204} 1 name:&r&6Sand_Newt's_Briefcase)"
-      - "unique:(), chance:(1), cmd:(give {player} minecraft:player_head{CustomModelData:205,SkullOwner:{Id:[I;-893508737,-1552592942,-1773711900,-1627534655],Properties:{textures:[{Value:'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzZlNjliMWM3ZTY5YmNkNDllZDk3NGY1YWMzNmVhMjc1ZWZhYmI4YzY0OWNiMmIxZmU5ZDZlYTYxNjZlYzMifX19'}]}},display:{Name:'{\"text\":\"&r&6Prismarine Newt\\'s Briefcase\"}'}} 1), display:(paper{CustomModelData:205} 1 name:&r&6Prismarine_Newt's_Briefcase)"
-      - "unique:(), chance:(1), cmd:(give {player} minecraft:player_head{CustomModelData:206,SkullOwner:{Id:[I;-893508737,-1552592942,-1773711900,-1627534655],Properties:{textures:[{Value:'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzZlNjliMWM3ZTY5YmNkNDllZDk3NGY1YWMzNmVhMjc1ZWZhYmI4YzY0OWNiMmIxZmU5ZDZlYTYxNjZlYzMifX19'}]}},display:{Name:'{\"text\":\"&r&6Ice Newt\\'s Briefcase\"}'}} 1), display:(paper{CustomModelData:206} 1 name:&r&6Ice_Newt's_Briefcase)"
-      - "unique:(), chance:(1), cmd:(give {player} minecraft:player_head{CustomModelData:207,SkullOwner:{Id:[I;-893508737,-1552592942,-1773711900,-1627534655],Properties:{textures:[{Value:'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzZlNjliMWM3ZTY5YmNkNDllZDk3NGY1YWMzNmVhMjc1ZWZhYmI4YzY0OWNiMmIxZmU5ZDZlYTYxNjZlYzMifX19'}]}},display:{Name:'{\"text\":\"&r&6Blackstone Newt\\'s Briefcase\"}'}} 1), display:(paper{CustomModelData:207} 1 name:&r&6Blackstone_Newt's_Briefcase)"
-      - "unique:(), chance:(1), cmd:(give {player} minecraft:player_head{CustomModelData:208,SkullOwner:{Id:[I;-893508737,-1552592942,-1773711900,-1627534655],Properties:{textures:[{Value:'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzZlNjliMWM3ZTY5YmNkNDllZDk3NGY1YWMzNmVhMjc1ZWZhYmI4YzY0OWNiMmIxZmU5ZDZlYTYxNjZlYzMifX19'}]}},display:{Name:'{\"text\":\"&r&6Copper Newt\\'s Briefcase\"}'}} 1), display:(paper{CustomModelData:208} 1 name:&r&6Copper_Newt's_Briefcase)"
-      - "unique:(), chance:(1), cmd:(give {player} minecraft:player_head{CustomModelData:209,SkullOwner:{Id:[I;-893508737,-1552592942,-1773711900,-1627534655],Properties:{textures:[{Value:'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzZlNjliMWM3ZTY5YmNkNDllZDk3NGY1YWMzNmVhMjc1ZWZhYmI4YzY0OWNiMmIxZmU5ZDZlYTYxNjZlYzMifX19'}]}},display:{Name:'{\"text\":\"&r&6Amethyst Newt\\'s Briefcase\"}'}} 1), display:(paper{CustomModelData:209} 1 name:&r&6Amethyst_Newt's_Briefcase)"
+1. Run `/crate create CustomShop` or any other name you want to name the crate
+2. Run `/ia` to open ItemsAdder's menu to retrieve non-default vending machine and newt's briefcase models under **All** section
+3. Run `/crate settings` to edit our **CustomShop** crate by adding items obtained from the previous step into the winnings
+4. Open up CratePlus's `config.yml` and change all winnings type to `COMMAND`
+5. Replicate the commands in the [previous section](https://github.com/zhenghanlee/CustomShop/wiki/How-to-Set-Up-Crates#cratesplus-example) into the configuration of the winnings
 
-```
+Note: When setting the commands to execute for the winnings, disregard the custom model data given by ItemsAdder. Instead, we still execute `- cs givehead %name% 101` for Wooden Vending Machine, `- cs givehead %name% 102` for Stone Vending Machine etc.
