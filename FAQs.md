@@ -3,8 +3,8 @@ Please refer to the following FAQs before requesting for support.
 ### 1. I want to use the plugin only for the admin shops, is there a way to disable normal users from creating custom shops?
 Yes, `customshop.createshop` is a permission node set to true by default. You can disable a permission group from creating shops by setting it to false with a permission plugin, such as LuckPerms.
 
-### 2. Do I need Towny or WorldGuard to use this plugin?
-No, they are soft-dependencies whose build/destroy permissions are supported by CustomShop. **Vault** and **ProtocolLib** are required though.
+### 2. I am using ItemsAdder. Why am I unable to place my shops down?
+Shops can only be created through the plugin's command, `/cs newshop` or `/cs newadminshop`. ItemsAdder's Add-On is merely added to support the plugin's shop textures.
 
 ### 3. Why are custom shops disappearing, leaving only barrier blocks behind?
 Custom shops are essentially armor stands embedded in barrier blocks, and armor stands are entities. Ensure that you do not have other plugins deleting armor stand entities.
