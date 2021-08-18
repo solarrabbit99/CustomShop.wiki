@@ -1,5 +1,6 @@
 ### Default permissions
 -   `customshop.createshop` - User able to create non-admin custom shops. Set to true by default.
+-   `customshop.createshop.*` - Increases the maximum number of shops a player can create (E.g. a player with `customshop.createshop.10` will be able to create a maximum of 10 shops).
 -   `customshop.removeshop.break` - User able to remove shops by breaking.
 
 ### Admin permissions
